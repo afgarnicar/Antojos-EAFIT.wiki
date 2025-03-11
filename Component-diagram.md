@@ -1,3 +1,8 @@
+# Diagram
+
+
+
+
 ## 1. Authentication Module
 
 Purpose: Manages user registration and access control using university email or ID
