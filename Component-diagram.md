@@ -1,6 +1,7 @@
 # Diagram
 
 
+![diagrama de componentes drawio](https://github.com/user-attachments/assets/01b971ee-6fc0-4eec-bd06-10075e26c611)
 
 
 ## 1. Authentication Module
