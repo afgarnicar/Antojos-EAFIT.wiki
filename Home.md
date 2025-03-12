@@ -24,3 +24,5 @@
 #### 10. [Data Model](https://github.com/afgarnicar/Antojos-EAFIT/wiki/Data-Model)
 
 #### 11. [Repository](https://github.com/afgarnicar/Antojos-EAFIT/wiki/Repository)
+
+#### 12. [Deployment Diagram](https://github.com/afgarnicar/Antojos-EAFIT/wiki/Deployment-Diagram)
