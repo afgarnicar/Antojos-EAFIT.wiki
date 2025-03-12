@@ -13,16 +13,14 @@
 
 #### 5. [Mockups](https://github.com/afgarnicar/Antojos-EAFIT/wiki/5.-Mockups)
 
-#### 6. [Readme File](https://github.com/afgarnicar/Antojos-EAFIT/wiki/6.-Readme-File)
+#### 6. [Video](https://github.com/afgarnicar/Antojos-EAFIT/wiki/4.-Video)
 
-#### 7. [Video](https://github.com/afgarnicar/Antojos-EAFIT/wiki/4.-Video)
+#### 7. [Project Management](https://github.com/afgarnicar/Antojos-EAFIT/wiki/5.-Project-Management)
 
-#### 8. [Project Management](https://github.com/afgarnicar/Antojos-EAFIT/wiki/5.-Project-Management)
+#### 8. [Context diagram](https://github.com/afgarnicar/Antojos-EAFIT/wiki/Component-diagram)
 
-#### 9. [Context diagram](https://github.com/afgarnicar/Antojos-EAFIT/wiki/Component-diagram)
+#### 9. [Data Model](https://github.com/afgarnicar/Antojos-EAFIT/wiki/Data-Model)
 
-#### 10. [Data Model](https://github.com/afgarnicar/Antojos-EAFIT/wiki/Data-Model)
+#### 10. [Repository](https://github.com/afgarnicar/Antojos-EAFIT/wiki/Repository)
 
-#### 11. [Repository](https://github.com/afgarnicar/Antojos-EAFIT/wiki/Repository)
-
-#### 12. [Deployment Diagram](https://github.com/afgarnicar/Antojos-EAFIT/wiki/Deployment-Diagram)
+#### 11. [Deployment Diagram](https://github.com/afgarnicar/Antojos-EAFIT/wiki/Deployment-Diagram)
