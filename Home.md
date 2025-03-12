@@ -15,4 +15,6 @@
 
 #### 6. [Context diagram](https://github.com/afgarnicar/Antojos-EAFIT/wiki/Component-diagram)
 
-#### 7. [Repository](https://github.com/afgarnicar/Antojos-EAFIT/wiki/Repository)
+#### 7. [Data Model](https://github.com/afgarnicar/Antojos-EAFIT/wiki/Data-Model)
+
+#### 8. [Repository](https://github.com/afgarnicar/Antojos-EAFIT/wiki/Repository)
