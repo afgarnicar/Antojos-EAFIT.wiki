@@ -17,6 +17,4 @@
 
 #### 7. [Project Management](https://github.com/afgarnicar/Antojos-EAFIT/wiki/5.-Project-Management)
 
-#### 8. [Component diagram](https://github.com/afgarnicar/Antojos-EAFIT/wiki/Component-diagram)
-
-#### 9. [Repository](https://github.com/afgarnicar/Antojos-EAFIT/wiki/Repository)
+#### 8. [Repository](https://github.com/afgarnicar/Antojos-EAFIT/wiki/Repository)
