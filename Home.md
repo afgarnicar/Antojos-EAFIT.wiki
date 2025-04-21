@@ -11,10 +11,12 @@
 
 #### 4. [Architecture & Data](https://github.com/afgarnicar/Antojos-EAFIT/wiki/4.-Architecture-&-Data)
 
-#### 5. [Mockups](https://github.com/afgarnicar/Antojos-EAFIT/wiki/5.-Mockups)
+#### 5. [Corporate Image](https://github.com/afgarnicar/Antojos-EAFIT/wiki/Corporate-Image)
 
-#### 6. [Video](https://github.com/afgarnicar/Antojos-EAFIT/wiki/4.-Video)
+#### 6. [Mockups](https://github.com/afgarnicar/Antojos-EAFIT/wiki/5.-Mockups)
 
-#### 7. [Project Management](https://github.com/afgarnicar/Antojos-EAFIT/wiki/5.-Project-Management)
+#### 7. [Video](https://github.com/afgarnicar/Antojos-EAFIT/wiki/4.-Video)
 
-#### 8. [Repository](https://github.com/afgarnicar/Antojos-EAFIT/wiki/Repository)
+#### 8. [Project Management](https://github.com/afgarnicar/Antojos-EAFIT/wiki/5.-Project-Management)
+
+#### 9. [Repository](https://github.com/afgarnicar/Antojos-EAFIT/wiki/Repository)
