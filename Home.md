@@ -11,15 +11,15 @@
 
 #### 4. [Architecture & Data](https://github.com/afgarnicar/Antojos-EAFIT/wiki/4.-Architecture-&-Data)
 
-#### 5. [Corporate Image](https://github.com/afgarnicar/Antojos-EAFIT/wiki/Corporate-Image)
+#### 5. [Corporate Image](https://github.com/afgarnicar/Antojos-EAFIT/wiki/5.-Corporate-Image)
 
-#### 6. [Mockups](https://github.com/afgarnicar/Antojos-EAFIT/wiki/5.-Mockups)
+#### 6. [Mockups](https://github.com/afgarnicar/Antojos-EAFIT/wiki/6.-Mockups)
 
-#### 7. [Video](https://github.com/afgarnicar/Antojos-EAFIT/wiki/4.-Video)
+#### 7. [Video](https://github.com/afgarnicar/Antojos-EAFIT/wiki/7.-Video)
 
-#### 8. [Project Management](https://github.com/afgarnicar/Antojos-EAFIT/wiki/5.-Project-Management)
+#### 8. [Project Management](https://github.com/afgarnicar/Antojos-EAFIT/wiki/8.-Project-Management)
 
-#### 9. [Format for Acceptance and Usability Testing](https://github.com/afgarnicar/Antojos-EAFIT/wiki/10.-Format-for-Acceptance-and-Usability-Testing)
+#### 9. [Format for Acceptance and Usability Testing](https://github.com/afgarnicar/Antojos-EAFIT/wiki/9.-Format-for-Acceptance-and-Usability-Testing)
 
 #### 10. [Repository](https://github.com/afgarnicar/Antojos-EAFIT/wiki/Repository)
 
